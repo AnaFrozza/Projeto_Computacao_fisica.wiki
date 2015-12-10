@@ -2,17 +2,17 @@
 _Piano utilizando papel-alumínio_
 
 **Materiais e Softwares** <br>
-1 ArduinoUno
-1 Cabo de Alimentação
-1 Protoboard
-20 fio condutores (Coloridos, pretos e vermelhos)
-8 fios condutores com jacaré nas pontas
-1 Buzzer
-1(1/2) Folha Sufite
-Papel-Aluminío
-Software arduino-1.6.4
-Software NetBeans IDE 8.0.2
-MySql Workbench 6.3
+1 ArduinoUno <br>
+1 Cabo de Alimentação<br>
+1 Protoboard<br>
+20 fio condutores (Coloridos, pretos e vermelhos)<br>
+8 fios condutores com jacaré nas pontas<br>
+1 Buzzer<br>
+1(1/2) Folha Sufite<br>
+Papel-Aluminío<br>
+Software arduino-1.6.4<br>
+Software NetBeans IDE 8.0.2<br>
+MySql Workbench 6.3<br>
 
 **Introdução** <br>
 Meu objetivo nesse projeto é a partir do hardware Arduino UNO e de seu software arduino-1.6.4, criar as 8 primeiras teclas de um piano (Dó, Ré, Mi, Fa, Sol, La, Si, Dob). Cada tecla apertada reproduz o som correspondente a sua nota musical, e assim, mostra na interface criada pelo software NetBeans IDE 8.0.2 e armazena no Banco de Dados utilizando o MySql Workbench 6.3, as teclas que foram apertadas. 
